@@ -20,6 +20,8 @@ Ferramenta gratuita para Windows que permite limpar sua lista de amigos do Leagu
 6. **Limpe a lista:** Clique no botão vermelho **3. Remover Amigos Fora das Pastas** e confirme.
 
 ---
+<img width="864" height="1159" alt="image" src="https://github.com/user-attachments/assets/b71706df-6ab7-480c-9d66-a6cfeacf803d" />
+
 
 ## ⚠️ Aviso importante
 * Este é um projeto independente feito pela comunidade e não possui vínculo oficial com a Riot Games.
